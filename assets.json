@@ -4,7 +4,9 @@
     "id": "1uZ0df9G1HuoEN4kuWBSHTkvQ__IdQA9f",
     "size": 201393455,
     "sha256": "746d68ad833087f31baaae98db1447f584c1fdaa2d5d3544c96a8e70ac2b57e2",
+    "component": "charts",
     "destination": "Data/Terrain/Textures/BMS",
+    "expandedSize": 212920220,
     "tileCount": 437
   },
   {
@@ -12,6 +14,7 @@
     "id": "1IEWfWqdgPBvl-KCl9ytwvNZT7BTf9D4o",
     "size": 303419654,
     "sha256": "c393c477715334f574429f1349987dbd919b3b642ed8f120184ad773c2c01dc4",
+    "component": "KTO",
     "destination": "Data/Terrain/Custom/KTO.raw",
     "expandedSize": 2331050550
   },
@@ -20,6 +23,7 @@
     "id": "1WHxG__g4sBJ_mMNx2avi5CjdgUSRQYDZ",
     "size": 304028108,
     "sha256": "c3a24ec1980683d371a7d04629d8c920060c1bcbc2c4a849324b8f9fb0bfedcd",
+    "component": "HTO",
     "destination": "Data/Terrain/Custom/HTO.raw",
     "expandedSize": 2327902660
   },
@@ -28,6 +32,7 @@
     "id": "1dJegiUCrn0rjw0GPecLf1iMRRVKHko5d",
     "size": 382533306,
     "sha256": "51cb573a9d62e4b5a0394698e9763cbbdd584a6826710cbaf5349ebe4d542d6d",
+    "component": "BTO",
     "destination": "Data/Terrain/Custom/BTO.raw",
     "expandedSize": 2352324204
   },
@@ -36,6 +41,7 @@
     "id": "1TLbcCxP7dvOKg-lrnB-rU7L9wPlw8VFz",
     "size": 365085375,
     "sha256": "e7a535d198cc48a60a38dd6afb6ed9baae8eceedbe97c39b267f99511209ae21",
+    "component": "ITO",
     "destination": "Data/Terrain/Custom/ITO.raw",
     "expandedSize": 2295380500
   },
@@ -44,6 +50,7 @@
     "id": "1x84-XOA3lVJYsR3ncv20ZMErcaYIz4U1",
     "size": 25878,
     "sha256": "f10ab4f038aa106922dd8cedc13a9a8de03c84c3b0e17724a1ffd2753ee181f6",
+    "component": "kotar",
     "destination": "Data/Static Objects/BMS-KOTAR.xml"
   },
   {
@@ -51,6 +58,7 @@
     "id": "13vw0OhGN124dZcSSbQOziZh1a7lqIj1b",
     "size": 4189,
     "sha256": "8b386e5a393b87d65447f63d1e2e65976a1e71a89c101921e17ac59f899be515",
+    "component": "heightmap-list",
     "destination": "Data/Terrain/Custom/BMSHeightmapList.xml"
   }
 ]

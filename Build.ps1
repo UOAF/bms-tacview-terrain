@@ -37,9 +37,9 @@ foreach ($asset in $assets) {
 $output = Join-Path $PSScriptRoot 'dist'
 New-Item -ItemType Directory -Path $output -Force | Out-Null
 $bootstrap = Join-Path $output 'bootstrap.exe'
-$source = Join-Path $PSScriptRoot 'src\Installer.cs'
+$sourceFiles = @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'src') -Filter '*.cs' -File | Sort-Object Name | ForEach-Object FullName)
 $appManifest = Join-Path $PSScriptRoot 'src\app.manifest'
-& $compiler /nologo /target:exe /platform:x64 /optimize+ /reference:System.Runtime.Serialization.dll "/win32manifest:$appManifest" "/resource:$assetManifest,assets.json" "/out:$bootstrap" $source
+& $compiler /nologo /target:exe /platform:x64 /optimize+ /reference:System.Runtime.Serialization.dll /reference:System.Windows.Forms.dll /reference:System.Drawing.dll "/win32manifest:$appManifest" "/resource:$assetManifest,assets.json" "/out:$bootstrap" @sourceFiles
 if ($LASTEXITCODE -ne 0) { throw 'The installer failed to compile.' }
 
 $name = "BMS-Tacview-Terrain-$version-x64.exe"
